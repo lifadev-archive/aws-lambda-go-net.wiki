@@ -92,6 +92,8 @@
     --stack-name hello-world-lwa
   ```
 
+  Wait a few minutes, please!
+
 3. Describe stack.
 
   ```sh
