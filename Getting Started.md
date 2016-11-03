@@ -74,9 +74,7 @@
 1. Download CloudFormation template.
 
   ```sh
-  curl \
-    -L https://github.com/eawsy/aws-lambda-go-net/raw/master/_asset/start.yaml \ 
-    -o start.yaml
+  curl -L https://github.com/eawsy/aws-lambda-go-net/raw/master/_asset/start.yaml -o start.yaml
   ```
 
 2. Launch stack.
