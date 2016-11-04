@@ -27,6 +27,11 @@
 
 4. Create application.
 
+  > You MUST run the server in a goroutine in the init function. The reason comes from the way 
+    [we support Go](https://github.com/eawsy/aws-lambda-go) on AWS Lambda. Roughly speaking, the build process 
+    generates a C shared library and as stated in the [Go design document](https://golang.org/s/execmodes), the main 
+    function is mandatory and must be empty.
+
   ```go
   package main
 
@@ -41,7 +46,6 @@
   }
 
   func init() {
-    // Important: you MUST run the server in a goroutine
     go http.Serve(net.Listener(), http.HandlerFunc(handle))
   }
 
